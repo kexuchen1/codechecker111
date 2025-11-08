@@ -1,0 +1,21 @@
+{
+  "name": "network-toolbox",
+  "version": "1.0.0",
+  "description": "Professional network diagnostic tools",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js",
+    "dev": "node server/server.js"
+  },
+  "keywords": [
+    "network",
+    "tools",
+    "traceroute",
+    "ping"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "package-name": "^0.1.0"
+  }
+}
